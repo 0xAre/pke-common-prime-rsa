@@ -1,0 +1,7 @@
+# Sage preparser output
+*.sage.py
+__pycache__/
+*.pyc
+
+# noisy run logs (Singular reload warnings); keep CSV + PNG + summary
+results/*.log
